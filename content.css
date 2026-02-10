@@ -1,0 +1,100 @@
+/* Fence: Dim mode */
+tr.inbox-fence-dim {
+  opacity: 0.2 !important;
+  transition: opacity 0.3s ease !important;
+  pointer-events: auto !important;
+}
+
+tr.inbox-fence-dim:hover {
+  opacity: 0.6 !important;
+}
+
+tr.inbox-fence-dim > td,
+tr.inbox-fence-dim a {
+  pointer-events: auto !important;
+}
+
+/* Fence: Hide mode */
+tr.inbox-fence-hide {
+  display: none !important;
+}
+
+/* Fence banner */
+.inbox-fence-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  margin: 0 0 2px 0;
+  background: linear-gradient(135deg, #0a2e1a, #0d3320);
+  border: 1px solid #1a5c35;
+  border-radius: 8px;
+  font-family: 'Google Sans', Roboto, sans-serif;
+  font-size: 13px;
+  color: #4ade80;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.inbox-fence-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.inbox-fence-banner-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.inbox-fence-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.inbox-fence-banner-title {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.inbox-fence-banner-sub {
+  font-size: 11px;
+  color: #2d8a56;
+}
+
+.inbox-fence-banner-stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: #2d8a56;
+}
+
+.inbox-fence-banner-stats strong {
+  color: #4ade80;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.inbox-fence-zero {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #1a5c35;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  color: #4ade80;
+  font-size: 12px;
+}
+
+/* Dark theme adjustments (Gmail dark mode) */
+.inbox-fence-banner.dark-theme {
+  background: linear-gradient(135deg, #071a10, #0a2618);
+  border-color: #143d25;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gmail Inbox Fence</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="2" x2="12" y2="22"></line>
+          <line x1="2" y1="12" x2="22" y2="12"></line>
+          <line x1="2" y1="2" x2="2" y2="22"></line>
+          <line x1="22" y1="2" x2="22" y2="22"></line>
+        </svg>
+      </div>
+      <h1>Inbox Fence</h1>
+      <p class="subtitle">Declare email bankruptcy. Start fresh.</p>
+    </div>
+
+    <div class="section">
+      <label for="fence-date">Fence Date</label>
+      <p class="hint">Emails before this date will be fenced off.</p>
+      <input type="datetime-local" id="fence-date">
+    </div>
+
+    <div class="section">
+      <label>Display Mode</label>
+      <div class="radio-group">
+        <label class="radio-option">
+          <input type="radio" name="mode" value="dim" checked>
+          <span class="radio-label">
+            <strong>Dim</strong>
+            <small>Fade out old emails (still visible)</small>
+          </span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="mode" value="hide">
+          <span class="radio-label">
+            <strong>Hide</strong>
+            <small>Completely hide old emails</small>
+          </span>
+        </label>
+      </div>
+    </div>
+
+    <div class="section">
+      <label class="toggle-row">
+        <span>Show fence banner in Gmail</span>
+        <input type="checkbox" id="show-banner" checked>
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+
+    <div class="section">
+      <label class="toggle-row">
+        <span>Enable extension</span>
+        <input type="checkbox" id="enabled" checked>
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+
+    <div class="actions">
+      <button id="save-btn" class="btn-primary">Set Fence</button>
+      <button id="clear-btn" class="btn-secondary">Remove Fence</button>
+    </div>
+
+    <div id="status" class="status hidden"></div>
+
+    <div class="section archive-section">
+      <div class="archive-info">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="16" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12.01" y2="8"></line>
+        </svg>
+        <p>Want to truly archive old emails? Use Gmail search:<br>
+        <code id="search-query">before:2025/02/09</code><br>
+        Select all → Archive. This extension only <em>visually</em> fences them.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
